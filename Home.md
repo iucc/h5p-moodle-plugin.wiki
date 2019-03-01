@@ -5,3 +5,7 @@ You can embed the H5P content anywhere in the course using a hack which is part 
 
 ## RTL support
 You can get unofficial RTL support by downloading this plugin when the branch is set for v14_rtl_support
+
+## Development management (Trello)
+Wish to get up to date with all the development team?
+Here is a link to the public Trello board: https://trello.com/b/BTI4MThh/h5p-customizations
